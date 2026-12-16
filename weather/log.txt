@@ -1,0 +1,7 @@
+First Name: Bharat
+Last Name: Venna
+Years of Experience: 7
+Previous Addresses:
+  1. Numel Solutions - Hyderabad
+  2. Trigid Innovations - Kakinada
+
