@@ -1,10 +1,10 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 from pydantic import BaseModel, Field
 from typing import List
 
 
 # Create server
-mcp = FastMCP("Other Inputs")
+mcp = MCPServer("Other Inputs")
 
 
 class Person(BaseModel):

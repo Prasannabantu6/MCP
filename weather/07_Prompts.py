@@ -1,7 +1,7 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 
 
-mcp = FastMCP("Prompt")
+mcp = MCPServer("Prompt")
 
 
 @mcp.prompt()

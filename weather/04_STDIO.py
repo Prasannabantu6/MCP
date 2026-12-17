@@ -1,6 +1,6 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 
-mcp = FastMCP("LocalNotes")
+mcp = MCPServer("LocalNotes")
 
 
 @mcp.tool()

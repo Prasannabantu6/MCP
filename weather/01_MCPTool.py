@@ -1,6 +1,6 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 
-mcp = FastMCP("Weather")
+mcp = MCPServer("Weather")
 
 @mcp.tool()
 def get_weather(location: str) -> str:

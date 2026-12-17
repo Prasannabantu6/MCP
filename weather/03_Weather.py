@@ -1,8 +1,8 @@
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server import MCPServer
 
 # Create MCP server
-mcp = FastMCP("weather")
+mcp = MCPServer("weather")
 
 
 # Register a function as an MCP tool
